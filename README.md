@@ -1,16 +1,35 @@
-# task_manager
+# Task Manager
 
-A new Flutter project.
+A simple Flutter to-do app.
 
-## Getting Started
+The home screen lists tasks, and the app supports a light/dark theme (use the sun icon on top to change modes). The task list starts with three sample tasks hardcoded in `lib/todo.dart`.
 
-This project is a starting point for a Flutter application.
+## Structure
 
-A few resources to get you started if this is your first Flutter project:
+```
+.
+├── lib/
+│   ├── main.dart       # App entry point; Provider + ThemeProvider, title "Task Manager"
+│   ├── Home.dart       # Home screen
+│   ├── todo.dart       # ToDo model and the sample task list
+│   ├── todo_item.dart  # Single task row
+│   └── Theme/          # Theme data and theme provider
+├── test/
+├── pubspec.yaml        # name: task_manager, version 1.0.0+1, Dart SDK >=3.3.0 <4.0.0
+└── android/ ios/ web/ windows/ linux/ macos/
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Dependencies (from `pubspec.yaml`): `flutter`, `cupertino_icons`, and `provider` for theme state.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+Requires a Flutter SDK (Dart `>=3.3.0 <4.0.0`).
+
+## Repository
+
+https://github.com/Raad0-0/task-manager
